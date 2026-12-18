@@ -6,27 +6,25 @@
 
 [![v1.0.0](https://img.shields.io/badge/stable-1.0.0-1d7669?style=flat-square)](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/releases/tag/v1.0.0) ![HTML](https://img.shields.io/badge/HTML-Offline-285e98?style=flat-square) ![ES + EN](https://img.shields.io/badge/ES-EN-714589?style=flat-square) ![GTA VI](https://img.shields.io/badge/GTA_VI-Fan_guide-785325?style=flat-square)
 
-**Track your clues from the first shack to the lighthouse.**
+**[English](#english)  ·  [Español](README.md#español)**
 
-[**Download HTML · 16 MB**](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/releases/download/v1.0.0/Tenebrae_Lux_v1_0_0.html) · [Quick start](#quick-start) · [Changelog](CHANGELOG.md) · [Español](README.md)
+Track your clues from the first shack to the lighthouse.  
+Sigue tus pistas desde la primera caseta hasta el faro.
+
+[**Download HTML / Descargar HTML · 16 MB**](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/releases/download/v1.0.0/Tenebrae_Lux_v1_0_0.html) · [Release v1.0.0](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/releases/tag/v1.0.0) · [Changelog / Historial](CHANGELOG.md)
 
 </div>
 
 ---
 
+## English
+
+[Modules](#eight-modules) · [Quick start](#quick-start) · [Verify download](#version-and-integrity) · [Español](README.md#español)
+
 A free companion for the **Grand Theft Auto VI** minigame. Record what you see in your run and check the next step. All 154 reference images are available offline.
 
 > [!WARNING]
-> Contains puzzle solutions and details of both endings. For hints, start with **How to solve it** and reveal one step at a time.
-
-## Quick start
-
-1. Download **Tenebrae_Lux_v1_0_0.html** from [the 1.0.0 release assets](../../releases/tag/v1.0.0).
-2. Open it in your browser with JavaScript enabled. Choose **English** or **Español** in the top bar.
-3. Press **M** to check the map and return to your puzzle. Mark the notes you already have.
-4. Before switching browsers or versions, use **My game → Save JSON**. Restore your log with **Load JSON**.
-
-The guide stores your entries locally. Your JSON keeps your clues, drawings and attempts. For GTA VI save instructions, see module 08.
+> Contains puzzle solutions and details of both endings. Open **How to solve it** to explore the reasoning one step at a time.
 
 ## Eight modules
 
@@ -43,6 +41,21 @@ The guide stores your entries locally. Your JSON keeps your clues, drawings and 
 
 **Stuck at 10/11?** Open step 10 under Secret ending, double-check your second call and search all six bridge zones. Symbols and locations can vary.
 
+## Quick start
+
+1. Download **Tenebrae_Lux_v1_0_0.html** from [the 1.0.0 release assets](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/releases/tag/v1.0.0).
+2. Open it in your browser with JavaScript enabled. Choose **English** or **Español** in the top bar.
+3. Press **M** to check the map and return to your puzzle. Mark the notes you already have.
+4. Before switching browsers or versions, use **My game → Save JSON**. Restore your log with **Load JSON**.
+
+The guide stores your entries locally. Your JSON keeps your clues, drawings and attempts. For GTA VI save instructions, see module 08.
+
+**Try the bridge.** Match the first line of your poem, then use **Symbols** to pair each object with the rune you see. Under **Crossing**, count columns from the left while facing the lighthouse. A rotated rune keeps its place in the sequence.
+
+### Privacy and offline use
+
+The guide runs in your browser without installation. It only uses the clues you enter. External references require a connection. Back up your log before clearing browser data or moving the HTML. Share the original HTML and keep your JSON private.
+
 ## Version and integrity
 
 Research cutoff · December 18, 2026. Built with AI assistance, gameplay testing and community sources. The author completed the normal ending and used other players’ runs to document the secret route.
@@ -53,6 +66,8 @@ Research cutoff · December 18, 2026. Built with AI assistance, gameplay testing
 Get-FileHash .\Tenebrae_Lux_v1_0_0.html -Algorithm SHA256
 ```
 
-[Report a missing clue](../../issues) with your platform, puzzle and step. Please leave out your JSON and personal details.
+[Report a missing clue](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/issues) with your platform, puzzle and step. Please leave out your JSON and personal details.
+
+### Credits and rights
 
 © 2026 **zaper3** · All rights reserved for the original code and text. Independent fan guide, unaffiliated with Rockstar Games or Take-Two Interactive. Screenshots and trademarks belong to their respective owners. See About for credits.
