@@ -26,7 +26,7 @@ A free companion for the **Grand Theft Auto VI** minigame. Record what you see i
 > [!WARNING]
 > Contains puzzle solutions and details of both endings. Open **How to solve it** to explore the reasoning one step at a time.
 
-## Eight modules
+### Eight modules
 
 | Stage | What you can do |
 | --- | --- |
@@ -41,7 +41,7 @@ A free companion for the **Grand Theft Auto VI** minigame. Record what you see i
 
 **Stuck at 10/11?** Open step 10 under Secret ending, double-check your second call and search all six bridge zones. Symbols and locations can vary.
 
-## Quick start
+### Quick start
 
 1. Download **Tenebrae_Lux_v1_0_0.html** from [the 1.0.0 release assets](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/releases/tag/v1.0.0).
 2. Open it in your browser with JavaScript enabled. Choose **English** or **Español** in the top bar.
@@ -56,7 +56,7 @@ The guide stores your entries locally. Your JSON keeps your clues, drawings and 
 
 The guide runs in your browser without installation. It only uses the clues you enter. External references require a connection. Back up your log before clearing browser data or moving the HTML. Share the original HTML and keep your JSON private.
 
-## Version and integrity
+### Version and integrity
 
 Research cutoff · December 18, 2026. Built with AI assistance, gameplay testing and community sources. The author completed the normal ending and used other players’ runs to document the secret route.
 
@@ -83,7 +83,7 @@ Guía gratuita para el minijuego de **Grand Theft Auto VI**. Anota lo que ves en
 > [!WARNING]
 > Contiene soluciones y detalles de ambos finales. Abre **Cómo se resuelve** para consultar el razonamiento paso a paso.
 
-## Ocho módulos
+### Ocho módulos
 
 | Etapa | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +98,7 @@ Guía gratuita para el minijuego de **Grand Theft Auto VI**. Anota lo que ves en
 
 **¿Te has quedado en 10/11?** Abre el paso 10 del final secreto, revisa la segunda llamada y recorre las seis zonas del puente. Los símbolos y las ubicaciones pueden variar.
 
-## Empezar
+### Empezar
 
 1. Descarga **Tenebrae_Lux_v1_0_0.html** desde [Assets de la versión 1.0.0](https://github.com/zaper3/Tenebrae-Lux-Interactiva-Guide-GTA6/releases/tag/v1.0.0).
 2. Abre el archivo en tu navegador con JavaScript activado. Elige **Español** o **English** en la barra superior.
@@ -113,7 +113,7 @@ El registro es local y manual. El JSON guarda tus pistas, dibujos e intentos. Pa
 
 La guía funciona en el navegador sin instalación. Solo utiliza las pistas que introduces. Los enlaces a fuentes externas requieren conexión. Exporta el registro antes de borrar los datos del navegador o mover el HTML. Comparte el HTML original y conserva tu JSON en privado.
 
-## Versión e integridad
+### Versión e integridad
 
 Investigación cerrada el 18 de diciembre de 2026. Guía elaborada con asistencia de IA, pruebas de juego y fuentes comunitarias. El autor completó el final normal. La ruta secreta se documentó con ayuda de otras partidas.
 
