@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="254" viewBox="0 0 1040 254" role="img" aria-labelledby="title">
+<title id="title">Tenebrae Lux · GTA VI · zaper3</title>
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#081518"/><stop offset="1" stop-color="#19433f"/></linearGradient><linearGradient id="light"><stop stop-color="#ffda91" stop-opacity="0"/><stop offset="1" stop-color="#ffda91" stop-opacity=".67"/></linearGradient><pattern id="stars" width="174" height="87" patternUnits="userSpaceOnUse"><path d="M37 20h2m90 32h1m-45 21h2M4 54h1m138-40h1" stroke="#aadac8" stroke-opacity=".48"/></pattern></defs>
+<rect width="1040" height="254" fill="url(#sky)"/><rect width="1040" height="207" fill="url(#stars)"/>
+<circle cx="839" cy="111" r="92" fill="#9be6c5" opacity=".06"/><g fill="none" stroke="#9be6c5" opacity=".25"><circle cx="839" cy="111" r="92"/><circle cx="839" cy="111" r="109" stroke-dasharray="2 6"/></g>
+<path d="M826 83 402 12l422 81M852 83l188-48v78L852 93" fill="url(#light)"/>
+<path d="M0 204Q180 194 320 205T690 202L1040 190V254H0" fill="#091e23"/>
+<path d="M0 218h173m41-5h292m65 13h226m92-6h151M31 237h395m13 5h67m82-5h401" stroke="#467772" opacity=".6"/>
+<path d="M657 209l78-30 37 2 44-23 61 5 61 28 102-8v27Z" fill="#0b181b"/>
+<g fill="#10272a" stroke="#ffcf83" stroke-width="2.4" stroke-linejoin="round"><path d="M812 174l15-71h24l15 71ZM818 103h42M822 78l17-14 17 14ZM839 63v-8M825 80v21h28V80Z"/><path d="M820 138l35-17m-39 37 43-18" stroke-width="6"/><path d="M831 83h16v13h-16Z" fill="#ffe1a3"/></g>
+<g font-family="Verdana,sans-serif"><text x="60" y="58" fill="#9be6c5" font-size="15" letter-spacing="5">ZAPER3   /   GTA VI</text><text x="56" y="139" font-family="Georgia,serif" font-size="73" letter-spacing="3" fill="#fcf6e8">Tenebrae Lux</text><text x="61" y="181" font-size="14" letter-spacing="3" fill="#ffcf83">GUÍA INTERACTIVA   ·   INTERACTIVE GUIDE</text></g></svg>
